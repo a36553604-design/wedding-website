@@ -1,0 +1,793 @@
+/* ===========================
+   Google Font Styling
+=========================== */
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+html{
+    scroll-behavior:smooth;
+}
+
+body{
+    font-family:'Poppins',sans-serif;
+    background:linear-gradient(135deg,#fff8f0,#fde9d9,#fff5ef);
+    color:#333;
+}
+
+/* ===========================
+   Hero Section
+=========================== */
+
+.hero{
+    height:100vh;
+    background:url("../assets/images/bg.jpg") center center/cover no-repeat;
+    position:relative;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    text-align:center;
+}
+
+.overlay{
+    position:absolute;
+    inset:0;
+    background:rgba(0,0,0,.45);
+}
+
+.hero-content{
+    position:relative;
+    z-index:2;
+    color:white;
+    padding:20px;
+}
+
+.hero h3{
+    font-size:30px;
+    letter-spacing:3px;
+    margin-bottom:15px;
+}
+
+.hero h1{
+    font-family:'Cinzel',serif;
+    font-size:65px;
+    margin-bottom:20px;
+    color:#FFD700;
+}
+
+.hero p{
+    font-size:20px;
+    max-width:700px;
+    margin:auto;
+}
+
+/* ===========================
+Divider
+=========================== */
+
+.divider{
+    text-align:center;
+    font-size:35px;
+    color:#C89B3C;
+    margin:40px 0;
+}
+
+/* ===========================
+Cards Section
+=========================== */
+
+.cards{
+
+    width:90%;
+    max-width:1300px;
+
+    margin:auto;
+
+    display:grid;
+
+    grid-template-columns:repeat(auto-fit,minmax(340px,1fr));
+
+    gap:40px;
+
+    padding-bottom:80px;
+
+}
+
+.card{
+
+    background:white;
+
+    border-radius:25px;
+
+    overflow:hidden;
+
+    box-shadow:0 10px 40px rgba(0,0,0,.15);
+
+    transition:.4s;
+
+}
+
+.card:hover{
+
+    transform:translateY(-12px);
+
+    box-shadow:0 20px 50px rgba(0,0,0,.25);
+
+}
+
+/* Image */
+
+.card img{
+
+    width:100%;
+
+    height:500px;
+
+    object-fit:cover;
+
+    object-position:center;
+
+}
+
+/* Card Content */
+
+.card-content{
+
+    padding:30px;
+
+    text-align:center;
+
+}
+
+.card-content h2{
+
+    font-family:'Cinzel',serif;
+
+    color:#8B5A2B;
+
+    font-size:34px;
+
+}
+
+.card-content h4{
+
+    color:#D4AF37;
+
+    font-size:24px;
+
+    margin:12px 0;
+
+    letter-spacing:3px;
+
+}
+
+/* Button */
+
+.btn{
+
+    display:inline-block;
+
+    margin-top:25px;
+
+    padding:15px 35px;
+
+    text-decoration:none;
+
+    background:#C89B3C;
+
+    color:white;
+
+    border-radius:40px;
+
+    transition:.3s;
+
+    font-weight:bold;
+
+}
+
+.btn:hover{
+
+    background:#8B5A2B;
+
+    transform:scale(1.05);
+
+}
+
+/* ===========================
+Footer
+=========================== */
+
+footer{
+
+    background:#2e1f16;
+
+    color:white;
+
+    text-align:center;
+
+    padding:50px 20px;
+
+}
+
+footer h2{
+
+    margin-bottom:15px;
+
+    color:#FFD700;
+
+}
+
+/* ===========================
+Responsive
+=========================== */
+
+@media(max-width:768px){
+
+.hero{
+
+height:80vh;
+
+}
+
+.hero h1{
+
+font-size:40px;
+
+}
+
+.hero h3{
+
+font-size:22px;
+
+}
+
+.hero p{
+
+font-size:17px;
+
+}
+
+.card img{
+
+height:420px;
+
+}
+
+}
+/* ==========================================
+   Wedding Page
+========================================== */
+
+.wedding-hero{
+
+height:100vh;
+
+background:url("../assets/images/bg.jpg") center/cover;
+
+position:relative;
+
+display:flex;
+
+justify-content:center;
+
+align-items:center;
+
+text-align:center;
+
+}
+
+.hero-overlay{
+
+position:absolute;
+
+inset:0;
+
+background:rgba(0,0,0,.55);
+
+}
+
+.hero-text{
+
+position:relative;
+
+z-index:2;
+
+color:white;
+
+padding:20px;
+
+}
+
+.hero-text h1{
+
+font-size:70px;
+
+font-family:'Cinzel',serif;
+
+color:#FFD700;
+
+margin:20px 0;
+
+}
+
+.hero-text h2{
+
+font-weight:300;
+
+margin-bottom:30px;
+
+}
+
+.couple{
+
+padding:80px 10%;
+
+text-align:center;
+
+}
+
+.couple-container{
+
+display:flex;
+
+flex-wrap:wrap;
+
+align-items:center;
+
+justify-content:center;
+
+gap:50px;
+
+margin-top:40px;
+
+}
+
+.couple img{
+
+width:350px;
+
+border-radius:25px;
+
+box-shadow:0 15px 40px rgba(0,0,0,.2);
+
+}
+
+.couple-text{
+
+max-width:500px;
+
+font-size:20px;
+
+line-height:1.8;
+
+}
+
+.details{
+
+padding:80px 10%;
+
+background:#fff7f2;
+
+text-align:center;
+
+}
+
+.detail-box{
+
+display:flex;
+
+justify-content:center;
+
+flex-wrap:wrap;
+
+gap:30px;
+
+margin-top:40px;
+
+}
+
+.detail-box div{
+
+background:white;
+
+padding:30px;
+
+border-radius:20px;
+
+width:250px;
+
+box-shadow:0 10px 30px rgba(0,0,0,.1);
+
+}
+
+.detail-box i{
+
+font-size:40px;
+
+color:#C89B3C;
+
+margin-bottom:15px;
+
+}
+
+.countdown{
+
+padding:80px;
+
+text-align:center;
+
+}
+
+#timer{
+
+display:flex;
+
+justify-content:center;
+
+flex-wrap:wrap;
+
+gap:25px;
+
+margin-top:40px;
+
+}
+
+#timer div{
+
+background:#C89B3C;
+
+color:black;
+
+padding:30px;
+
+border-radius:20px;
+
+width:120px;
+
+}
+
+#timer span{
+
+font-size:40px;
+
+font-weight:bold;
+
+display:block;
+
+}
+/* ===================================
+   Wedding Story
+=================================== */
+
+.story{
+
+padding:80px 12%;
+
+text-align:center;
+
+background:#fff;
+
+}
+
+.story h2{
+
+font-family:'Cinzel',serif;
+
+font-size:40px;
+
+color:#8B5A2B;
+
+margin-bottom:30px;
+
+}
+
+.story p{
+
+font-size:20px;
+
+line-height:1.8;
+
+max-width:900px;
+
+margin:auto;
+
+}
+
+/* ===================================
+Timeline
+=================================== */
+
+.timeline{
+
+padding:80px 10%;
+
+background:#fff8f0;
+
+text-align:center;
+
+}
+
+.timeline h2{
+
+font-family:'Cinzel',serif;
+
+font-size:40px;
+
+margin-bottom:50px;
+
+color:#8B5A2B;
+
+}
+
+.timeline-container{
+
+display:grid;
+
+grid-template-columns:repeat(auto-fit,minmax(220px,1fr));
+
+gap:30px;
+
+}
+
+.timeline-card{
+
+background:white;
+
+padding:30px;
+
+border-radius:20px;
+
+box-shadow:0 10px 30px rgba(0,0,0,.1);
+
+transition:.3s;
+
+}
+
+.timeline-card:hover{
+
+transform:translateY(-8px);
+
+}
+
+.timeline-card h3{
+
+margin-bottom:15px;
+
+color:#C89B3C;
+
+}
+
+/* ===================================
+Venue
+=================================== */
+
+.venue{
+
+padding:80px 10%;
+
+text-align:center;
+
+}
+
+.venue h2{
+
+font-family:'Cinzel',serif;
+
+font-size:40px;
+
+color:#8B5A2B;
+
+margin-bottom:20px;
+
+}
+
+.venue h3{
+
+margin-bottom:15px;
+
+font-size:28px;
+
+}
+
+.venue p{
+
+font-size:18px;
+
+line-height:1.8;
+
+margin-bottom:30px;
+
+}
+
+/* ===================================
+Gallery
+=================================== */
+
+.gallery{
+
+padding:80px 8%;
+
+background:#fff7f2;
+
+text-align:center;
+
+}
+
+.gallery h2{
+
+font-family:'Cinzel',serif;
+
+font-size:40px;
+
+margin-bottom:50px;
+
+color:#8B5A2B;
+
+}
+
+.gallery-grid{
+
+display:grid;
+
+grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+
+gap:25px;
+
+}
+
+.gallery-grid img{
+
+width:100%;
+
+height:320px;
+
+object-fit:cover;
+
+border-radius:20px;
+
+box-shadow:0 10px 25px rgba(0,0,0,.15);
+
+transition:.4s;
+
+}
+
+.gallery-grid img:hover{
+
+transform:scale(1.05);
+
+}
+/* ==========================================
+RSVP
+========================================== */
+
+.rsvp{
+
+padding:80px 10%;
+
+text-align:center;
+
+background:white;
+
+}
+
+.rsvp h2{
+
+font-size:42px;
+
+font-family:'Cinzel',serif;
+
+color:#8B5A2B;
+
+margin-bottom:20px;
+
+}
+
+.rsvp form{
+
+max-width:650px;
+
+margin:auto;
+
+display:flex;
+
+flex-direction:column;
+
+gap:18px;
+
+margin-top:40px;
+
+}
+
+.rsvp input,
+
+.rsvp textarea,
+
+.rsvp select{
+
+padding:16px;
+
+border-radius:10px;
+
+border:1px solid #ddd;
+
+font-size:16px;
+
+font-family:Poppins;
+
+}
+
+.rsvp textarea{
+
+resize:none;
+
+}
+
+/* ==========================================
+Music
+========================================== */
+
+.music{
+
+padding:70px;
+
+text-align:center;
+
+background:#fff8f0;
+
+}
+
+.music h2{
+
+margin-bottom:25px;
+
+font-size:38px;
+
+color:#8B5A2B;
+
+font-family:'Cinzel',serif;
+
+}
+
+/* ==========================================
+Back To Top
+========================================== */
+
+#topBtn{
+
+position:fixed;
+
+right:25px;
+
+bottom:25px;
+
+width:55px;
+
+height:55px;
+
+border:none;
+
+border-radius:50%;
+
+background:#C89B3C;
+
+color:white;
+
+font-size:24px;
+
+cursor:pointer;
+
+box-shadow:0 5px 20px rgba(0,0,0,.2);
+
+transition:.3s;
+
+}
+
+#topBtn:hover{
+
+background:#8B5A2B;
+
+transform:scale(1.1);
+
+}
